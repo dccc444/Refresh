@@ -1,7 +1,7 @@
 {
   "C_Cpp.intelliSenseEngine": "default",
   "idf.espIdfPath": "/home/hyperlovimia/esp/v5.5.1/esp-idf",
-  "idf.pythonInstallPath": "/home/hyperlovimia/anaconda3/bin/python",
+  "idf.pythonInstallPath": "d:\\code\\esp-tools\\tools\\idf-python\\3.11.2\\python.exe",
   "idf.openOcdConfigs": [
     "board/esp32s3-builtin.cfg"
   ],
